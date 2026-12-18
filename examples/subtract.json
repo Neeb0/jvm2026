@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "module": "subtract",
+  "functions": {
+    "main": {
+      "params": 0, "locals": 0,
+      "code": [[1, 9], [1, 4], [16, "sub"], [14], [15]]
+    },
+    "sub": {
+      "params": 2, "locals": 2,
+      "code": [[2, 0], [2, 1], [5], [17]]
+    }
+  }
+}

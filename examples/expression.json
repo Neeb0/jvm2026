@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "module": "expression",
+  "functions": {
+    "main": {"locals": 0, "code": [[1, 5], [1, 3], [4], [1, 2], [6], [14], [15]]}
+  }
+}

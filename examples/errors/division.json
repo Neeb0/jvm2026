@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "module": "division",
+  "functions": {
+    "main": {"locals": 0, "code": [[1, 42], [13], [7], [14], [15]]}
+  }
+}

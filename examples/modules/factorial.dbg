@@ -1,0 +1,14 @@
+break math.fact:0
+continue
+continue
+frames
+list
+step
+stack
+delete math.fact:0
+finish
+stack
+finish
+stack
+continue
+quit

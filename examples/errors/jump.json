@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "module": "bad_jump",
+  "functions": {
+    "main": {"locals": 0, "code": [[13], [11, 3], [15]]}
+  }
+}

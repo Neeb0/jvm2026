@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "module": "answer",
+  "functions": {
+    "main": {"locals": 0, "code": [[1, 42], [14], [15]]}
+  }
+}

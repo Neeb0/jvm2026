@@ -1,0 +1,10 @@
+break fact:0
+continue
+continue
+frames
+locals
+step
+stack
+delete fact:0
+continue
+quit

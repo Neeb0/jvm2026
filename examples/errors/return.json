@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "module": "bad_return",
+  "functions": {
+    "main": {"params": 0, "locals": 0, "code": [[16, "pair"], [14], [15]]},
+    "pair": {"params": 0, "locals": 0, "code": [[1, 3], [1, 4], [17]]}
+  }
+}

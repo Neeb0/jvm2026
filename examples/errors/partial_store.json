@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "module": "partial_store",
+  "functions": {
+    "main": {
+      "locals": 1,
+      "code": [
+        [13], [12, 4],
+        [1, 42], [3, 0],
+        [2, 0], [14], [15]
+      ]
+    }
+  }
+}

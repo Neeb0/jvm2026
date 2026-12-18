@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "module": "uninitialized",
+  "functions": {
+    "main": {"locals": 1, "code": [[2, 0], [14], [15]]}
+  }
+}

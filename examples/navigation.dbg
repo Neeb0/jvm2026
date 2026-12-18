@@ -1,0 +1,11 @@
+break fact:10
+continue
+list
+stack
+delete fact:10
+next
+stack
+finish
+stack
+continue
+quit

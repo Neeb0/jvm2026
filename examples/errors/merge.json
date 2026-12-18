@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "module": "bad_merge",
+  "functions": {
+    "main": {
+      "locals": 0,
+      "code": [
+        [13], [12, 3],
+        [1, 42],
+        [14], [15]
+      ]
+    }
+  }
+}
